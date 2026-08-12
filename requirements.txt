@@ -15,4 +15,6 @@ faiss-cpu
 # notebook
 ipykernel
 
+streamlit
+
 
