@@ -1,0 +1,18 @@
+python-dotenv
+
+# langchain
+langchain
+langchain-core
+langchain-community
+# llm
+langchain-groq
+# langchain-mistral
+# splitters
+langchain-text-splitters
+# embeddings
+# vectorstores
+faiss-cpu
+# notebook
+ipykernel
+
+
